@@ -1,5 +1,5 @@
 *GromacsWrapper* is a python package that wraps system calls to "Gromacs":http://www.gromacs.org tools into thin classes. This allows for fairly seamless integration of the gromacs tools into "python":http://www.python.org scripts. This is generally superior to shell scripts because of python’s better error handling and superior data structures. It also allows for modularization and code re-use. In addition, commands, warnings and errors are logged to a file so that there exists a complete history of what has been done.
 
-See the full "GromacsWrapper online documentation":http://sbcb.bioch.ox.ac.uk/oliver/software/GromacsWrapper/ for details.
+See the full "GromacsWrapper online documentation":http://sbcb.bioch.ox.ac.uk/oliver/software/GromacsWrapper/html for details.
 
 Please use the "Issue Tracker":http://github.com/orbeckst/GromacsWrapper/issues to report bugs and enhancement requests.
