@@ -1,6 +1,6 @@
 # Maintaining the online docs on github
 
-There are probably better recipes out there to maintain the gh-pages of a project (see Stackoverflow etc...) but for the moment the GromacsWrapper pages are kept up to date with the following protocol.
+There are probably better recipes out there to maintain the gh-pages of a project (see Stackoverflow etc...) but for the moment the [GromacsWrapper Online Documentation](http://orbeckst.github.com/GromacsWrapper/index.html) is kept up to date with the following protocol.
 
 Have one directory with master/develop to do work and a separate one where the gh-pages branch is checked out.
     
