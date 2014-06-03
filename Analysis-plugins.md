@@ -29,7 +29,7 @@ A plugin instance can often be customized, which translates into setting differe
 Typical analysis
 
 1. [run()](http://orbeckst.github.io/GromacsWrapper/analysis/core.html#gromacs.analysis.Simulation.run) the analysis (that is, running the underlying Gromacs tool on the trajectories). This typically takes a long time. These primary data are saved in files.
-2. [analyze()(http://orbeckst.github.io/GromacsWrapper/analysis/core.html#gromacs.analysis.Simulation.analyze) the data that was produced; this might not do anything or it might carry out further complex analysis tasks. Either way, all "final" results are stored in  the [dict-like](http://orbeckst.github.io/GromacsWrapper/gromacs/core/utilities.html#gromacs.utilities.AttributeDict) attribute `Plugin.results`. 
+2. [analyze()](http://orbeckst.github.io/GromacsWrapper/analysis/core.html#gromacs.analysis.Simulation.analyze) the data that was produced; this might not do anything or it might carry out further complex analysis tasks. Either way, all "final" results are stored in  the [dict-like](http://orbeckst.github.io/GromacsWrapper/gromacs/core/utilities.html#gromacs.utilities.AttributeDict) attribute `Plugin.results`. 
 3. [plot()](http://orbeckst.github.io/GromacsWrapper/analysis/core.html#gromacs.analysis.Simulation.plot) the data. Not all plugins implement the plot method, though.
 
 Typically, if the primary data already exist, running step 1 (`Simulation.run(plugin=PluginName)`) will not do anything; the behaviour can be changed with the `force=True` flag. 
