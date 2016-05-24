@@ -41,7 +41,7 @@ Basic protocol for preparing a release.
    python setup.py sdist bdist_egg bdist_wheel upload
    ```
 
-1. Create the docs and upload to PyPi
+1. [[Preparing online docs|Create the docs]] and upload to PyPi
    ```
    source GMXRC
    python setup.py build_sphinx upload_docs
