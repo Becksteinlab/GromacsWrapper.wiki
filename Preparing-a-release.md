@@ -53,5 +53,6 @@ Basic protocol for preparing a release.
    git commit -m 'bumped release' gromacs/version.py
    git push
    ```
+
    (Increase the PATCH level of the release and make sure that `RELEASE = False`)
 1. close the issue
