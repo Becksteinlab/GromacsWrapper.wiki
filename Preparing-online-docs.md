@@ -1,4 +1,16 @@
-# Maintaining the online docs on github
+## Docs on Read The Docs
+http://gromacswrapper.readthedocs.org/ updates automatically from the GitHub repo. Both master and devel branches are available.
+
+## Docs on PyPi
+Legacy docs, but we try to maintain them.
+```
+python setup.py build_sphinx upload_docs
+```
+
+## Maintaining the online docs on github
+
+*Outdated --- we use Read The Docs http://gromacswrapper.readthedocs.org/* (should remove or fully automate via travis)
+
 
 There are probably better recipes out there to maintain the gh-pages of a project (see Stackoverflow etc...) but for the moment the [GromacsWrapper Online Documentation](http://orbeckst.github.com/GromacsWrapper/index.html) is kept up to date with the following protocol.
 
