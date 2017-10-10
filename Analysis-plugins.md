@@ -1,3 +1,7 @@
+The plugins were removed from GromacsWrapper in release 0.7.0 (see issue [#82](https://github.com/Becksteinlab/GromacsWrapper/issues/82)) and now live in the _unmaintained_ repository https://github.com/Becksteinlab/gromacswrapper.analysis
+
+----
+
 ## Trajectory Analysis
 
 [Trajectory analysis](http://orbeckst.github.io/GromacsWrapper/analysis.html) follows the same philosophy as the rest of GromacsWrapper: use native Gromacs tools to do all the work and just provide some glue to run these tools and read in the data produced by these tools. Gromacs tools typically produce ASCII data files in the multi-column [xmgrace](http://plasma-gate.weizmann.ac.il/Grace/) format (read with `xmgrace -nxy`). Therefore, GromacsWrapper uses the [XVG class](http://orbeckst.github.io/GromacsWrapper/gromacs/core/fileformats/xvg.html) to access these files. The advantage of the `XVG` class are that data is available via NumPy arrays and a number of plotting tools are available as methods including ways for [coarse graining data](http://orbeckst.github.io/GromacsWrapper/gromacs/core/fileformats/xvg.html).
