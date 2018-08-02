@@ -1,5 +1,12 @@
 Various questions and answers that came up.
 
+# Is GromacsWrapper still maintained?
+Yes, but development is sporadic. 
+
+For questions/problems please use the [issue tracker](https://github.com/Becksteinlab/GromacsWrapper/issues); you can add [`@orbeckst`](https://github.com/orbeckst) to get the attention of the primary developer/bug fixer; _please use the issue tracker instead of private email_.
+
+Feel free to contribute, [pull requests are very welcome](http://makeapullrequest.com/)!
+
 # What can I do if my Gromacs commands are named differently? 
 
 From issue [#124](https://github.com/Becksteinlab/GromacsWrapper/issues/124): 
