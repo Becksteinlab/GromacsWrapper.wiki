@@ -21,4 +21,4 @@ Fork the repository and [[create a PR|How to do PRs]] or, if you have write acce
 Discuss all issues related to a PR in the comments to the PR. 
 
 # Release management
-See [[Preparing releases]]
+See [[Preparing a release]]
