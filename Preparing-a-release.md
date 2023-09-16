@@ -8,5 +8,5 @@
     3. `twine upload dist/*`
      
 * Note: the tags need to be pushed to GitHub with `git push --tags`. (You can add text to the [releases on GitHub](https://github.com/Becksteinlab/GromacsWrapper/releases).) 
-* Packages are published from the tagged (pip package, conda package (TODO), tar balls on GitHub); zenodo DOIs and snapshots are automatically minted.
-* Docs are managed on ReadTheDocs and automatically update.
+* Packages are published from the tagged (pip package, conda package (regro-cf autobot should make a PR once the PyPi package is up, can take a day), tar balls on GitHub); zenodo DOIs and snapshots are automatically minted.
+* Docs are managed on ReadTheDocs and _should_ automatically update (although it doesn't hurt to check and have docs build manually)
